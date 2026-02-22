@@ -1,0 +1,10 @@
+checks:
+  - id: row_count_diff_pct
+    threshold: 0.01
+    hard_fail: true
+  - id: avg_torque_diff_pct
+    threshold: 0.05
+    hard_fail: true
+  - id: jitter_p95_diff_pct
+    threshold: 0.08
+    hard_fail: true
